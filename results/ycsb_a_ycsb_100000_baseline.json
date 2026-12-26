@@ -1,0 +1,16 @@
+{
+  "mode": "baseline",
+  "run_id": "ycsb_a_ycsb_100000",
+  "dataset": "ycsb_100000.csv",
+  "write_ops": 50000,
+  "read_ops": 50000,
+  "load_seconds": 37.51,
+  "write_throughput_ops_sec": 1332.98,
+  "injected_modified": 3,
+  "injected_deleted": 3,
+  "ground_truth_tampered_count": 6,
+  "detected_count": 0,
+  "detection_rate": 0.0,
+  "recovery_seconds": null,
+  "timestamp": "2026-12-24T10:15:40.519938+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "mode": "proposed_hash_chain",
+  "run_id": "ycsb_a_ycsb_250000",
+  "dataset": "ycsb_250000.csv",
+  "write_ops": 125000,
+  "read_ops": 125000,
+  "load_seconds": 97.862,
+  "write_throughput_ops_sec": 1277.31,
+  "crash_triggered": false,
+  "checkpoints_checked": 500,
+  "broken_seqs": [],
+  "injected_modified": 5,
+  "injected_deleted": 5,
+  "ground_truth_tampered_count": 10,
+  "detected_count": 10,
+  "true_positives": 10,
+  "detection_rate": 1.0,
+  "recovered_count": 10,
+  "recovery_seconds": 1.5761,
+  "post_recovery_remaining_issues": 0,
+  "timestamp": "2026-12-24T10:19:33.525603+00:00"
+}
